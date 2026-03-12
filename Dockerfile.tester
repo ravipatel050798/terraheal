@@ -1,0 +1,5 @@
+FROM python:3.11-slim
+WORKDIR /app
+RUN pip install psycopg2-binary
+COPY src/worker/sandbox_test.py /app/sandbox_test.py
+CMD ["python", "sandbox_test.py"]
